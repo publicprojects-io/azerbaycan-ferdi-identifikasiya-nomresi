@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "azerbaycan-ferdi-identifikasiya-nomresi"
+crate = "azerbaycan-ferdi-identifikasiya-nomresi"
+owner_team = "publicprojects-io/azerbaycan-ferdi-identifikasiya-nomresi-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Azərbaycan"
+name_en = "Azerbaijan"
+iso = "AZ"
+
+[identifier]
+name = "Fərdi İdentifikasiya Nömrəsi (FİN)"
+name_en = "Personal Identification Number (FIN)"
+reference_title = "Azerbaijani identity card"
+reference_url = "https://en.wikipedia.org/wiki/Azerbaijani_identity_card"
+description = "Seven digits and upper-case letters that never change. The letter O is never used (only the digit 0). The number encodes nothing about the holder and no check character is published."
+where_found = "Printed on the identity card as \"Personal No\", and in the machine-readable zone of older cards and passports; asked for by e-government services (ASAN, SİMA) and courier and customs services."
+format = "Seven digits and upper-case letters that never change. The letter O is never used (only the digit 0). The number encodes nothing about the holder and no check character is published."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

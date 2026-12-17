@@ -1,0 +1,51 @@
+{
+  "identifier": "azerbaycan-ferdi-identifikasiya-nomresi",
+  "crate": "azerbaycan-ferdi-identifikasiya-nomresi",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "5VBK5VR",
+      "expected": "Ok",
+      "compact": "5VBK5VR"
+    },
+    {
+      "id": "TV-2",
+      "input": "5VBK5V",
+      "expected": "Length",
+      "compact": "5VBK5V"
+    },
+    {
+      "id": "TV-3",
+      "input": "5VBK5VO",
+      "expected": "Structure",
+      "compact": "5VBK5VO"
+    },
+    {
+      "id": "TV-4",
+      "input": "5VBK5V0",
+      "expected": "Ok",
+      "compact": "5VBK5V0"
+    },
+    {
+      "id": "TV-5",
+      "input": "§VBK5VR",
+      "expected": "Characters",
+      "compact": "§VBK5VR"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "5VBK5VR",
+      "compact": "5VBK5VR"
+    }
+  ]
+}
