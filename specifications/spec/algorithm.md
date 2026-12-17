@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Identification Number (FIN) (Azerbaijan)"
 identifier: azerbaycan-ferdi-identifikasiya-nomresi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -114,5 +114,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `azerbaycan-ferdi-identifikasiya-nomresi` of `generator/defs/azerbaycan-ferdi-identifikasiya-nomresi/defs/rust.rs` in the Rust
+The reference implementation is section `azerbaycan-ferdi-identifikasiya-nomresi` of `azerbaycan-ferdi-identifikasiya-nomresi/defs/rust.rs` in the Rust
 generator, emitted as the crate [`azerbaycan-ferdi-identifikasiya-nomresi`](https://github.com/publicprojects-io/azerbaycan-ferdi-identifikasiya-nomresi/tree/main/implementations/rust).

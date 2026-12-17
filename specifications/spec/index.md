@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Identification Number (FIN) (Azerbaijan)"
 identifier: azerbaycan-ferdi-identifikasiya-nomresi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Identification Number (FIN) — Fərdi İdentifikasiya Nömrəsi (FİN) |
 | Country | Azerbaijan (Azərbaycan), ISO 3166 code `AZ` |
 | Slug | `azerbaycan-ferdi-identifikasiya-nomresi` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`azerbaycan-ferdi-identifikasiya-nomresi`](https://github.com/publicprojects-io/azerbaycan-ferdi-identifikasiya-nomresi/tree/main/implementations/rust) (Rust) |
 

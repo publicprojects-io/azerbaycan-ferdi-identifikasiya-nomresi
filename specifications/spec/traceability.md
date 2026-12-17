@@ -1,7 +1,7 @@
 ---
 title: "Traceability: Personal Identification Number (FIN) (Azerbaijan)"
 identifier: azerbaycan-ferdi-identifikasiya-nomresi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

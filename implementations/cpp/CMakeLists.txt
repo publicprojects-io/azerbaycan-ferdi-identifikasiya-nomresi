@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(azerbaycan_ferdi_identifikasiya_nomresi
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Identification Number (FIN) of Azerbaijan"
   HOMEPAGE_URL "https://github.com/publicprojects-io/azerbaycan-ferdi-identifikasiya-nomresi/tree/main/implementations/cpp"
   LANGUAGES CXX)

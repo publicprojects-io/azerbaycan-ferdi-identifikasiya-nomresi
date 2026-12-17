@@ -1,6 +1,6 @@
 .{
     .name = .azerbaycan_ferdi_identifikasiya,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0xcbbf10f38e37cf1b, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},
